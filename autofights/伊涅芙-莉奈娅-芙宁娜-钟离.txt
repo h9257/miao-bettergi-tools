@@ -1,0 +1,11 @@
+钟离  s(0.2), e(hold), wait(0.2), w(0.2), click(middle)
+
+伊涅芙 e, wait(0.2), e, wait(0.2), e, wait(0.2), check, wait(0.2), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.3)
+
+钟离  e(hold)
+
+芙宁娜 attack(0.1), keydown(E), wait(0.3), keyup(E)
+
+钟离   e(hold)
+
+莉奈娅 attack(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.4), keydown(E), wait(0.05), attack(0.82), keyup(E), wait(1), check

@@ -1,0 +1,16 @@
+// ========== 前置起手（开场铺场，防止未拉仇恨脱战） ==========
+伊涅芙 e
+芙宁娜 e
+哥伦比娅 e, check
+
+// ========== 主循环 ==========
+// 伊涅芙
+伊涅芙 e, wait(0.4), check, wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.3)
+// 哥伦比娅
+哥伦比娅 e, attack(0.3), check, wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, attack, e, attack(0.3), check, wait(0.3)
+// 芙宁娜
+芙宁娜 e, wait(0.2), keypress(Q), wait(0.1), ready, wait(0.4), check, wait(0.3)
+// 莉奈娅
+莉奈娅 attack(0.05), keydown(E),wait(0.05),attack(0.82),keyup(E), wait(1), check, wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.3)
+
+

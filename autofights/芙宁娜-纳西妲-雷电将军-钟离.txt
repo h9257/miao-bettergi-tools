@@ -1,0 +1,12 @@
+钟离  s(0.2), e(hold), wait(0.2), w(0.2), click(middle)
+
+芙宁娜 attack(0.1), keydown(E), wait(0.3), keyup(E)
+
+纳西妲 click(middle),keydown(e),wait(0.25),moveby(2100,0),wait(0.05),moveby(2100,0),wait(0.05),moveby(2100,-1100),wait(0.05),moveby(1300,-1800),wait(0.05),moveby(1300,-1800),keyup(e),wait(0.12),click(middle), check, wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.3)
+
+钟离  e(hold)
+
+雷电将军 e, attack(0.22), check, wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check
+
+
+

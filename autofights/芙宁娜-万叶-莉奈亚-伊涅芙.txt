@@ -1,0 +1,15 @@
+// ========== 前置起手（开场铺场，防止未拉仇恨脱战） ==========
+伊涅芙 e
+莉奈娅 e
+芙宁娜 e
+枫原万叶 keydown(E), wait(0.48), keyup(E), attack(0.3)
+
+// ========== 主循环 ==========
+// 伊涅芙(盾卫): 挂盾 → Q火箭飞拳放炮台, 放完即退, 不站场
+伊涅芙 e, check, wait(0.2), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.3)
+// 莉奈娅(奶+岩辅): E召唤露米持续攻击 → Q群奶, 放完即退(不投喂, 放弃究极形态)
+莉奈娅 attack(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.4), keydown(E), wait(0.1), keyup(E), check
+// 芙宁娜(水铺): E三小只挂水 → Q增伤, 放完即退, 不站场
+芙宁娜 e, wait(0.2), keypress(Q), wait(0.1), ready, check, wait(0.3)
+// 枫原万叶(聚怪+扩散): 长E吸怪 → 下落砸地 → Q扩散上色, 放完即退, 不普攻
+枫原万叶 keydown(E), wait(0.48), keyup(E), attack(0.3), wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.3)

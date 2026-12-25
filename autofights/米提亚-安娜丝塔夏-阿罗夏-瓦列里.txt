@@ -1,0 +1,9 @@
+// ========== 主循环（整个文件会被反复循环执行，不要写「回到开头」） ==========
+// 瓦列里
+瓦列里 e, check, attack(0.4), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), check
+// 安娜丝塔夏
+安娜丝塔夏 wait(0.1), e, check
+// 米提亚
+米提亚 wait(0.1), e(hold), wait(0.8), charge(1.7), check, wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), ready, wait(0.3), charge(1.5), check
+// 阿罗夏
+阿罗夏 wait(0.1), e, check, keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), check

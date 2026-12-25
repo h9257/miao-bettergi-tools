@@ -1,0 +1,11 @@
+// ========== 主循环（整个文件会被反复循环执行，不要写「回到开头」） ==========
+// 那维莱特：kazuhaPartyName = （与游戏内队伍名完全一致）；自动拾取掉落物 pickDropsAfterFight = false（交给万叶长E 聚怪
+那维莱特 attack(0.08), e
+// 枫原万叶：kazuhaPartyName = （与游戏内队伍名完全一致）；自动拾取掉落物 pickDropsAfterFight = false（交给万叶长E 聚怪）
+枫原万叶 attack(0.01), wait(0.1), ready, keydown(E), wait(0.48), keyup(E), attack(0.3), check, keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), ready
+// 伊涅芙
+伊涅芙 e, attack(0.1), check, keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check
+// 瑶瑶
+瑶瑶 attack(0.01), e, wait(0.3), check
+// 那维莱特
+那维莱特 attack(0.01), e, wait(0.3), charge(3.2), check, q, ready, e, wait(0.3), charge(3)
