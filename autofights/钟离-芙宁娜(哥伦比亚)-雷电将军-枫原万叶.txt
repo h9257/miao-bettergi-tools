@@ -1,0 +1,7 @@
+钟离  s(0.2), e(hold), wait(0.2), w(0.2), click(middle)
+芙宁娜 attack(0.1), keydown(E), wait(0.3), keyup(E)
+//如果要用"哥伦比亚"请打开"战斗中持续索敌"
+哥伦比娅 attack(0.1), check, keydown(e), wait(0.3), keyup(e), wait(0.1), check,  keydown(w), wait(1), keyup(w)
+钟离  e(hold)
+枫原万叶 keydown(E), wait(0.48), keyup(E), attack(0.3), wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check, wait(0.3)
+雷电将军 e, attack(0.22), check, wait(0.3), keypress(q), wait(0.1), keypress(q), wait(0.1), keypress(q), wait(0.1), ready, check
